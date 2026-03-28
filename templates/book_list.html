@@ -1,0 +1,73 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<!-- 🧭 CATEGORY SECTION -->
+<div class="category-bar text-center py-3">
+
+    <div class="container d-flex justify-content-between">
+
+        <div class="cat-item">📖 Fiction</div>
+        <div class="cat-item">📚 Education</div>
+        <div class="cat-item">📘 Comics</div>
+        <div class="cat-item">📗 Novel</div>
+        <div class="cat-item">📙 History</div>
+        <div class="cat-item">📕 Kids</div>
+
+    </div>
+
+</div>
+
+<!-- 🎬 HERO SECTION -->
+<div class="hero-banner d-flex align-items-center text-white">
+
+    <div class="container">
+        <h1 class="display-4 fw-bold">Discover Your Next Book</h1>
+        <p>Explore thousands of books 📚</p>
+    </div>
+
+</div>
+
+<!-- 🛍️ PRODUCTS -->
+<div class="container mt-4 text-end">
+    <a href="/add/" class="btn btn-success">+ Add Book</a>
+</div>
+<div class="container mt-5">
+{% if books %}
+    <div class="row">
+
+{% for book in books %}
+<div class="col-md-3 mb-4">
+
+    <div class="product-card">
+
+        <img src="{{ book.image.url }}" class="product-img">
+
+        <div class="p-3 text-center">
+            <h6>{{ book.title }}</h6>
+            <p class="text-muted">{{ book.author }}</p>
+            <h6 class="text-success">₹{{ book.price }}</h6>
+
+            <!-- 🛒 Cart -->
+            <a href="/add-to-cart/{{ book.id }}/" class="btn btn-dark btn-sm w-100 mb-2">Add to Cart</a>
+
+            <!-- ✏️ Edit + ❌ Delete -->
+            <div class="d-flex justify-content-between">
+                <a href="/update/{{ book.id }}/" class="btn btn-warning btn-sm">Edit</a>
+                <a href="/delete/{{ book.id }}/" class="btn btn-danger btn-sm">Delete</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+{% endfor %}
+
+
+</div>
+{% else %}
+    <h3 class="text-center mt-5">❌ No books found</h3>
+{% endif %}
+{% endblock %}

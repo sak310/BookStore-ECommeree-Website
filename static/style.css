@@ -1,0 +1,675 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+/* 🌈 Hero Section */
+
+.hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f');
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* 📚 Card Styling */
+
+.book-card {
+    border: none;
+    border-radius: 15px;
+    transition: 0.4s;
+    overflow: hidden;
+}
+
+.book-card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.book-card:hover {
+    transform: translateY(-10px) scale(1.03);
+}
+
+
+/* 🔥 Glow Button */
+
+.btn-primary {
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    box-shadow: 0 0 10px #0d6efd;
+}
+
+
+/* 🔝 Scroll Button */
+
+#topBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: none;
+    background: black;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 50%;
+}
+
+
+/* 🎬 Fade Animation */
+
+.fade-in {
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* Background Gradient */
+
+.bg-gradient {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+
+/* Form Card */
+
+.form-card {
+    width: 400px;
+    border-radius: 15px;
+}
+
+
+/* Glow Button */
+
+.glow-btn {
+    transition: 0.3s;
+}
+
+.glow-btn:hover {
+    box-shadow: 0 0 15px #28a745;
+}
+
+
+/* Cart Cards */
+
+.cart-card {
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.cart-card:hover {
+    transform: scale(1.05);
+}
+
+
+/* Success Page */
+
+.success-bg {
+    background: linear-gradient(to right, #00b09b, #96c93d);
+}
+
+.success-box {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+
+/* Animations */
+
+.animate-fade {
+    animation: fadeIn 1s ease-in;
+}
+
+.animate-bounce {
+    animation: bounce 1.5s infinite;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes bounce {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+
+/* 🔥 Modern Footer */
+
+.footer {
+    background: linear-gradient(135deg, #1e1e2f, #343a40);
+    color: white;
+    padding: 25px 0;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.3);
+    animation: fadeInUp 1s ease-in-out;
+}
+
+.container {
+    flex: 1;
+}
+
+
+/* Social icons */
+
+.social-icons span {
+    font-size: 20px;
+    margin: 0 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.social-icons span:hover {
+    color: #0d6efd;
+    transform: scale(1.2);
+}
+
+
+/* Animation */
+
+@keyframes fadeInUp {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+/* 🌈 Background */
+
+.login-bg {
+    height: 90vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* 🧊 Bigger Card */
+
+.login-card {
+    width: 480px;
+    /* 🔥 increased size */
+    padding: 50px;
+    /* 🔥 more padding */
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    animation: fadeInUp 0.8s ease;
+}
+
+
+/* 🎬 Animation */
+
+@keyframes fadeInUp {
+    from {
+        transform: translateY(40px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+/* ✨ Inputs */
+
+.input-field {
+    padding: 14px;
+    border-radius: 10px;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+.input-field:focus {
+    box-shadow: 0 0 12px #667eea;
+    transform: scale(1.03);
+}
+
+
+/* 🔥 Button */
+
+.login-btn {
+    background: linear-gradient(135deg, #ff6a00, #ee0979);
+    color: white;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ee0979;
+}
+
+
+/* 📱 Mobile */
+
+@media(max-width: 500px) {
+    .login-card {
+        width: 90%;
+        padding: 30px;
+    }
+}
+
+
+/* 🌈 Background */
+
+.cart-bg {
+    min-height: 90vh;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+}
+
+
+/* 🧊 Cart Card */
+
+.cart-card {
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.4s;
+    animation: fadeInUp 0.8s ease;
+}
+
+.cart-card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.cart-card:hover {
+    transform: translateY(-10px) scale(1.03);
+}
+
+
+/* 🎬 Animation */
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* 🛒 Empty Cart */
+
+.empty-cart {
+    margin-top: 100px;
+    color: white;
+    animation: fadeInUp 1s ease;
+}
+
+.empty-cart h2 {
+    font-size: 60px;
+}
+
+
+/* 🔥 Buttons */
+
+.checkout-btn {
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.checkout-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #dd2476;
+}
+
+.browse-btn {
+    background: #fff;
+    color: #000;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.browse-btn:hover {
+    transform: scale(1.05);
+}
+
+
+/* 🛒 Cart Item */
+
+.cart-item {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+    animation: fadeInUp 0.5s ease;
+}
+
+.cart-item:hover {
+    transform: scale(1.02);
+}
+
+
+/* 📸 Image */
+
+.cart-img {
+    width: 120px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+/* 🔢 Quantity Box */
+
+.qty-box {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+
+/* 🔍 Category Bar */
+
+.category-bar {
+    background: #f8f9fa;
+}
+
+.cat-item {
+    padding: 10px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cat-item:hover {
+    color: #ff6a00;
+}
+
+
+/* 🎬 Hero Banner */
+
+.hero-banner {
+    height: 300px;
+    background: url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f');
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* 🛍️ Product Card */
+
+.product-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+}
+
+.product-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-card {
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+
+/* 📦 Add Book Card (like cart) */
+
+.add-book-card {
+    width: 450px;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    animation: fadeInUp 0.8s ease;
+}
+
+
+/* ✨ Input */
+
+.input-field {
+    padding: 12px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.input-field:focus {
+    box-shadow: 0 0 10px #fff;
+    transform: scale(1.02);
+}
+
+
+/* 🔥 Button */
+
+.add-btn {
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #0072ff;
+}
+
+
+/* 📦 Signup Card */
+
+.signup-card {
+    width: 450px;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    animation: fadeInUp 0.8s ease;
+}
+
+
+/* 🔥 Signup Button */
+
+.signup-btn {
+    background: linear-gradient(135deg, #11998e, #38ef7d);
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.signup-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #38ef7d;
+}
+
+.back-btn {
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    color: white;
+    border-radius: 10px;
+    padding: 8px 15px;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px #dd2476;
+}
+
+.floating-back {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background: #ff512f;
+    color: white;
+    padding: 12px;
+    border-radius: 50%;
+}
+
+
+/* ✏️ Update Button */
+
+.update-btn {
+    background: linear-gradient(135deg, #ff7e5f, #feb47b);
+    color: white;
+    padding: 12px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.update-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #ff7e5f;
+}
+
+
+/* 🌈 Navbar Gradient (same as add book theme) */
+
+.custom-navbar {
+    background: linear-gradient(135deg, #1d2671, #c33764);
+}
+
+
+/* Navbar text */
+
+.custom-navbar .navbar-brand,
+.custom-navbar a,
+.custom-navbar span {
+    color: white !important;
+}
+
+
+/* Search box */
+
+.custom-navbar input {
+    border-radius: 10px;
+}
+
+
+/* Buttons */
+
+.custom-navbar .btn {
+    border-radius: 8px;
+}
+
+.custom-navbar {
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    backdrop-filter: blur(10px);
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+footer {
+    margin-top: 0;
+}
+
+
+/* 🌈 Footer same as navbar */
+
+
+/* 🌈 Full width footer */
+
+
+/* Full width footer */
+
+.custom-footer {
+    width: 100vw;
+    /* FULL SCREEN WIDTH */
+    margin-left: calc(-50vw + 50%);
+    /* BREAK OUT OF CONTAINER */
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    color: white;
+    padding: 25px 40px;
+}
+
+
+/* Remove bootstrap row spacing */
+
+.custom-footer .row {
+    margin: 0;
+}
+
+
+/* Inner spacing control */
+
+.footer-inner {
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* Links */
+
+.custom-footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.custom-footer a:hover {
+    color: #ffd700;
+}
+
+
+/* Divider */
+
+.custom-footer hr {
+    border-color: rgba(255, 255, 255, 0.3);
+}

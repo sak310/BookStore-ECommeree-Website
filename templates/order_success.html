@@ -1,0 +1,28 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Order Success</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="{% static 'style.css' %}">
+<script src="{% static 'script.js' %}"></script>
+
+</head>
+
+<body class="success-bg d-flex justify-content-center align-items-center vh-100">
+
+<div class="text-center success-box animate-bounce">
+
+    <h1 class="text-success">✅ Order Successful!</h1>
+    <p>Your books will arrive soon 📦</p>
+
+    <a href="/" class="btn btn-primary mt-3 glow-btn">Back to Home</a>
+
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
